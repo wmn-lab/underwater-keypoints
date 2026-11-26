@@ -24,6 +24,16 @@ The controlled FLSea evaluations use up to **1,000 keypoints per image**.
 
 The real-frame experiment uses a fixed ALIKED-N16 descriptor and mutual nearest-neighbor matching across detectors. The detector has **307,443 network parameters** and runs at **57.6 FPS** from image input to final keypoints on an NVIDIA GeForce RTX 4070 Ti SUPER at **968 × 608**. We also evaluate repeatability on TURBID 3D and show cross-frame matching examples on EASI and HAUD.
 
+### Qualitative results
+
+**Keypoint repeatability on FLSea.** Yellow points are re-detected within 3 pixels. Gray points mark projected reference keypoints without a corresponding detection. M4 combines moderate turbidity and moderate Gaussian blur.
+
+![Keypoint re-detection across eight detectors under turbidity, Gaussian blur, and mixed degradation on FLSea](assets/flsea-repeatability.png)
+
+**Cross-frame matching on HAUD.** Yellow lines show geometric inliers. On the illustrated gravel-bed pair, the proposed detector yields 313 inliers, compared with 169 for Shi–Tomasi and 161 for R2D2.
+
+![Cross-frame matching in aquatic plants, gravel, and large-stone scenes on HAUD](assets/haud-frame-matching.png)
+
 ## Code availability
 
 Code release is planned.
