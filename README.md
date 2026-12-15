@@ -1,4 +1,4 @@
-# Dual-branch keypoint detection and repeatability learning under multiple underwater degradations
+# Adaptive dual-branch keypoint detection and repeatability ranking for underwater visual matching under compound degradations
 
 Turbidity reduces local contrast, while blur spreads edges and fine structures. When the two occur together, corresponding keypoints can be missed or ranked too low to keep in one of the views. We learn to detect and rank keypoints so that corresponding structures are more likely to be retained in both views under a fixed keypoint budget.
 
@@ -36,4 +36,4 @@ The real-frame experiment uses a fixed ALIKED-N16 descriptor and mutual nearest-
 
 ## Code availability
 
-Code release is planned.
+The source code, pretrained weights, and dataset generation scripts will be publicly released upon acceptance of the paper.
